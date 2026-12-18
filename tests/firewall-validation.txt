@@ -1,0 +1,6 @@
+Chain FORWARD (policy ACCEPT 5 packets, 420 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        5   420 ACCEPT     all  --  *      *       0.0.0.0/0            0.0.0.0/0            ctstate RELATED,ESTABLISHED
+2        0     0 DROP       all  --  *      *       0.0.0.0/0            0.0.0.0/0            ctstate INVALID
+3        5   420 LOG        icmp --  *      *       192.168.20.0/24      192.168.10.0/24      icmptype 8 limit: avg 5/min burst 5 LOG flags 0 level 4 prefix "FW-BLOCK: "
+4        5   420 DROP       icmp --  *      *       192.168.20.0/24      192.168.10.0/24      icmptype 8

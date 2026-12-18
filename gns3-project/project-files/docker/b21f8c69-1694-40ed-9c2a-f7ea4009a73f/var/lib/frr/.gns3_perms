@@ -1,0 +1,12 @@
+600:100:102:/var/lib/frr/ospfd.json
+644:0:0:/var/lib/frr/.gns3_perms
+640:100:102:/var/lib/frr/commit-20261217114749579247998.json
+640:100:102:/var/lib/frr/commit-20261217114902556111082.json
+640:100:102:/var/lib/frr/commit-20261217112612384413982.json
+640:100:102:/var/lib/frr/commit-20261218094315819643289.json
+640:100:102:/var/lib/frr/commit-index.dat
+640:100:102:/var/lib/frr/commit-20261218090351571996109.json
+640:100:102:/var/lib/frr/commit-20261217114726894451925.json
+640:100:102:/var/lib/frr/commit-20261217114932049673717.json
+640:100:102:/var/lib/frr/commit-20261217130945301097270.json
+700:100:102:/var/lib/frr

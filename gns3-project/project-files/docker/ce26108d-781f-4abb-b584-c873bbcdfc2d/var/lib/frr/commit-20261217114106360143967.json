@@ -1,0 +1,14 @@
+{
+  "frr-interface:lib": {
+    "interface": [
+      {
+        "name": "eth0"
+      }
+    ]
+  },
+  "frr-logging:logging": {
+    "syslog": {
+      "level": "info"
+    }
+  }
+}

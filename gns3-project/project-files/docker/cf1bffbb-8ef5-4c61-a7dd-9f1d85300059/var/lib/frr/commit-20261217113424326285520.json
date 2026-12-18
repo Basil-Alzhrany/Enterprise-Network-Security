@@ -1,0 +1,36 @@
+{
+  "frr-interface:lib": {
+    "interface": [
+      {
+        "name": "eth0",
+        "frr-zebra:zebra": {
+          "ipv4-addrs": [
+            {
+              "ip": "192.168.10.1",
+              "prefix-length": 24
+            }
+          ]
+        }
+      },
+      {
+        "name": "eth1",
+        "frr-zebra:zebra": {
+          "ipv4-addrs": [
+            {
+              "ip": "10.0.0.1",
+              "prefix-length": 30
+            }
+          ]
+        }
+      },
+      {
+        "name": "eth2"
+      }
+    ]
+  },
+  "frr-logging:logging": {
+    "syslog": {
+      "level": "info"
+    }
+  }
+}

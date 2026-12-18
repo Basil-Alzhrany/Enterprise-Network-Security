@@ -1,0 +1,7 @@
+{
+  "frr-logging:logging": {
+    "syslog": {
+      "level": "info"
+    }
+  }
+}

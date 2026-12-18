@@ -1,0 +1,7 @@
+640:100:102:/etc/frr/vtysh.conf
+644:0:0:/etc/frr/.gns3_perms
+640:100:102:/etc/frr/frr.conf
+640:100:102:/etc/frr/daemons
+640:100:102:/etc/frr/frr.conf.sav
+640:100:102:/etc/frr/support_bundle_commands.conf
+750:100:102:/etc/frr
